@@ -1,0 +1,15 @@
+# Computer Networks - Quick Notes
+
+1. OSI Model has 7 layers:
+   - Physical
+   - Data Link
+   - Network
+   - Transport
+   - Session
+   - Presentation
+   - Application
+
+2. TCP is connection-oriented, reliable, uses 3-way handshake.
+UDP is connectionless, faster but unreliable.
+
+3. IP address: IPv4 (32-bit), IPv6 (128-bit).

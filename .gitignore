@@ -1,0 +1,46 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+test.txt
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+.env
+
+.venv_exprep/
+.venv_exprep
+
+# Logs and database
+*.log
+*.sqlite3
+*.db
+
+# PyCharm / VSCode settings
+.idea/
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# FAISS / pickle / large data
+data/*.pkl
+data/*.index
+uploads/
+
+.
